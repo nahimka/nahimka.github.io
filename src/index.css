@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  input[type="datetime-local"],
+  input[type="number"],
+  select {
+    @apply w-full text-sm px-2.5 py-1.5 rounded-lg border border-gray-200
+           bg-gray-50 text-gray-800 outline-none transition-colors
+           focus:border-blue-400 focus:bg-white;
+  }
+  input[readonly] {
+    @apply bg-gray-100 text-gray-400 cursor-default border-gray-100;
+  }
+}
